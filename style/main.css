@@ -1,0 +1,141 @@
+html {
+  scroll-behavior: smooth;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+p {
+  margin: 0;
+}
+
+ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+img {
+  width: 100%;
+  max-width: 100%;
+  display: block;
+  height: auto;
+}
+
+.container {
+  max-width: 1380px;
+  margin: 0 auto;
+  padding-left: 10px;
+  padding-right: 10px;
+  outline: solid red;
+}
+@media screen and (min-width: 363px) {
+  .container {
+    width: 363px;
+  }
+}
+@media screen and (min-width: 724px) {
+  .container {
+    width: 724px;
+  }
+}
+@media screen and (min-width: 1380px) {
+  .container {
+    width: 1380px;
+  }
+}
+
+.header {
+  padding-top: 10px;
+  padding-bottom: 10px;
+  background-color: #30352E;
+}
+@media screen and (min-width: 724px) {
+  .header {
+    padding-top: 9px;
+    padding-bottom: 8px;
+  }
+}
+@media screen and (min-width: 1380px) {
+  .header {
+    padding-top: 14px;
+    padding-bottom: 40px;
+    position: absolute;
+    width: 100%;
+    z-index: 3;
+    background-color: transparent;
+  }
+}
+.header__container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.header__img {
+  width: 100px;
+  height: 100px;
+}
+@media screen and (min-width: 724px) {
+  .header__img {
+    width: 110px;
+    height: 110px;
+  }
+}
+.header__btn {
+  width: 60px;
+  height: 60px;
+  background-color: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  border-color: 1px solid #F4EFE5;
+}
+@media screen and (min-width: 1380px) {
+  .header__btn {
+    display: none;
+  }
+}
+.header__icon {
+  width: 50px;
+  height: 50px;
+}
+.header__use {
+  stroke: #F4EFE5;
+}
+.header__nav {
+  display: none;
+}
+@media screen and (min-width: 1380px) {
+  .header__nav {
+    display: block;
+  }
+}
+.header__list {
+  display: none;
+}
+@media screen and (min-width: 1380px) {
+  .header__list {
+    display: block;
+    display: flex;
+    gap: 26px;
+    border-top: 1px solid #F4EFE5;
+    border-bottom: 1px solid #F4EFE5;
+    padding-top: 15px;
+    padding-bottom: 15px;
+  }
+}
+.header__link {
+  color: #F4EFE5;
+  font-family: Manrope;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 20px;
+}/*# sourceMappingURL=main.css.map */
