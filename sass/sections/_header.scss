@@ -2,6 +2,7 @@
 .header {
   padding-top: 10px;
   padding-bottom: 10px;
+  background-color: $paper-deep;
 
 
   @media screen and (min-width: 724px) {
@@ -11,24 +12,32 @@
   @media screen and (min-width: 1380px) {
     padding-top: 14px;
     padding-bottom: 40px;
-    position: absolute;
+    position: fixed;
     width: 100%;
     z-index: 3;
-    background-color: transparent;
+
   }
   &__container {
     display: flex;
     justify-content: space-between;
     align-items: center;
   }
+  &__logo{
+    display: flex;
+  }
   &__img {
-    width: 100px;
-    height: 100px;
+    width: 45px;
+    height: 45px;
 
     @media screen and (min-width: 724px) {
       width: 110px;
       height: 110px;
     }
+  }
+  &__box{
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
   }
   &__btn {
     width: 60px;
@@ -38,7 +47,7 @@
     align-items: center;
     justify-content: center;
     border-radius: 8px;
-    border-color: 1px solid $color1;
+    border-color: 1px solid $paper-deep;
 
     @media screen and (min-width: 1380px) {
       display: none;
@@ -49,7 +58,7 @@
     height: 50px;
   }
   &__use {
-    stroke: $color1;
+    stroke: $paper-deep;
   }
   &__nav{
     display: none;
@@ -65,14 +74,14 @@
       display: block;
       display: flex;
       gap: 26px;
-      border-top: 1px solid $color1;
-      border-bottom: 1px solid $color1;
+      border-top: 1px solid $paper-deep;
+      border-bottom: 1px solid $paper-deep;
       padding-top: 15px;
       padding-bottom: 15px;
     }
   }
   &__link {
-    color: $color1;
+    color: $paper-deep;
     font-family: Manrope;
     font-size: 18px;
     font-style: normal;

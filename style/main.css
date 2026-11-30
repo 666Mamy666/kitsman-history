@@ -54,7 +54,7 @@ img {
 .header {
   padding-top: 10px;
   padding-bottom: 10px;
-  background-color: #30352E;
+  background-color: #e9e4d8;
 }
 @media screen and (min-width: 724px) {
   .header {
@@ -66,10 +66,9 @@ img {
   .header {
     padding-top: 14px;
     padding-bottom: 40px;
-    position: absolute;
+    position: fixed;
     width: 100%;
     z-index: 3;
-    background-color: transparent;
   }
 }
 .header__container {
@@ -77,15 +76,23 @@ img {
   justify-content: space-between;
   align-items: center;
 }
+.header__logo {
+  display: flex;
+}
 .header__img {
-  width: 100px;
-  height: 100px;
+  width: 45px;
+  height: 45px;
 }
 @media screen and (min-width: 724px) {
   .header__img {
     width: 110px;
     height: 110px;
   }
+}
+.header__box {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
 }
 .header__btn {
   width: 60px;
@@ -95,7 +102,7 @@ img {
   align-items: center;
   justify-content: center;
   border-radius: 8px;
-  border-color: 1px solid #F4EFE5;
+  border-color: 1px solid #e9e4d8;
 }
 @media screen and (min-width: 1380px) {
   .header__btn {
@@ -107,7 +114,7 @@ img {
   height: 50px;
 }
 .header__use {
-  stroke: #F4EFE5;
+  stroke: #e9e4d8;
 }
 .header__nav {
   display: none;
@@ -125,17 +132,38 @@ img {
     display: block;
     display: flex;
     gap: 26px;
-    border-top: 1px solid #F4EFE5;
-    border-bottom: 1px solid #F4EFE5;
+    border-top: 1px solid #e9e4d8;
+    border-bottom: 1px solid #e9e4d8;
     padding-top: 15px;
     padding-bottom: 15px;
   }
 }
 .header__link {
-  color: #F4EFE5;
+  color: #e9e4d8;
   font-family: Manrope;
   font-size: 18px;
   font-style: normal;
   font-weight: 400;
   line-height: 20px;
+}
+
+.hero {
+  padding-top: 10px;
+  padding-bottom: 48px;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url("../../../img/hero.webp");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+@media screen and (min-width: 724px) {
+  .hero {
+    padding-top: 32px;
+    padding-bottom: 80px;
+  }
+}
+@media screen and (min-width: 1380px) {
+  .hero {
+    padding-top: 262px;
+    padding-bottom: 278px;
+  }
 }/*# sourceMappingURL=main.css.map */
