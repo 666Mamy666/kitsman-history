@@ -55,6 +55,9 @@ img {
   padding-top: 10px;
   padding-bottom: 10px;
   background-color: #e9e4d8;
+  position: fixed;
+  width: 100%;
+  z-index: 3;
 }
 @media screen and (min-width: 724px) {
   .header {
@@ -65,10 +68,7 @@ img {
 @media screen and (min-width: 1380px) {
   .header {
     padding-top: 14px;
-    padding-bottom: 40px;
-    position: fixed;
-    width: 100%;
-    z-index: 3;
+    padding-bottom: 20px;
   }
 }
 .header__container {
@@ -78,15 +78,18 @@ img {
 }
 .header__logo {
   display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
 }
 .header__img {
   width: 45px;
   height: 45px;
 }
-@media screen and (min-width: 724px) {
+@media screen and (min-width: 1380px) {
   .header__img {
-    width: 110px;
-    height: 110px;
+    width: 60px;
+    height: 60px;
   }
 }
 .header__box {
@@ -94,15 +97,43 @@ img {
   flex-direction: column;
   gap: 4px;
 }
+@media screen and (min-width: 1380px) {
+  .header__box {
+    gap: 8px;
+  }
+}
+.header__title {
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.6;
+  letter-spacing: 2px;
+}
+@media screen and (min-width: 1380px) {
+  .header__title {
+    font-size: 20px;
+    letter-spacing: 3px;
+  }
+}
+.header__text {
+  font-size: 9px;
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: 1px;
+}
+@media screen and (min-width: 1380px) {
+  .header__text {
+    font-size: 11px;
+    letter-spacing: 3px;
+  }
+}
 .header__btn {
-  width: 60px;
-  height: 60px;
+  width: 40px;
+  height: 45px;
   background-color: transparent;
   display: flex;
   align-items: center;
   justify-content: center;
-  border-radius: 8px;
-  border-color: 1px solid #e9e4d8;
+  border-color: 1px solid #4d5540;
 }
 @media screen and (min-width: 1380px) {
   .header__btn {
@@ -110,11 +141,11 @@ img {
   }
 }
 .header__icon {
-  width: 50px;
-  height: 50px;
+  width: 20px;
+  height: 20px;
 }
 .header__use {
-  stroke: #e9e4d8;
+  stroke: #4d5540;
 }
 .header__nav {
   display: none;
@@ -132,24 +163,24 @@ img {
     display: block;
     display: flex;
     gap: 26px;
-    border-top: 1px solid #e9e4d8;
-    border-bottom: 1px solid #e9e4d8;
+    border-top: 1px solid #4d5540;
+    border-bottom: 1px solid #4d5540;
     padding-top: 15px;
     padding-bottom: 15px;
   }
 }
 .header__link {
-  color: #e9e4d8;
-  font-family: Manrope;
-  font-size: 18px;
+  color: #4d5540;
+  font-family: DM Sans;
+  font-size: 16px;
   font-style: normal;
   font-weight: 400;
   line-height: 20px;
 }
 
 .hero {
-  padding-top: 10px;
-  padding-bottom: 48px;
+  padding-top: 170px;
+  padding-bottom: 148px;
   background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url("../../../img/hero.webp");
   background-repeat: no-repeat;
   background-position: center;
@@ -157,13 +188,87 @@ img {
 }
 @media screen and (min-width: 724px) {
   .hero {
-    padding-top: 32px;
-    padding-bottom: 80px;
+    padding-top: 220px;
+    padding-bottom: 150px;
   }
 }
 @media screen and (min-width: 1380px) {
   .hero {
     padding-top: 262px;
     padding-bottom: 278px;
+  }
+}
+.hero__eyebrow {
+  font-size: 11px;
+  font-weight: 400;
+  line-height: 1.6;
+  letter-spacing: 1.5px;
+  color: #fdde9f;
+}
+.hero__title {
+  font-size: 39px;
+  font-weight: 600;
+  line-height: 1.2;
+  color: #e9e4d8;
+  font-family: Playfair Display;
+  margin-top: 24px;
+  margin-bottom: 16px;
+}
+@media screen and (min-width: 724px) {
+  .hero__title {
+    font-size: 56px;
+  }
+}
+@media screen and (min-width: 1380px) {
+  .hero__title {
+    font-size: 78px;
+    margin-bottom: 24px;
+  }
+}
+.hero__subtitle {
+  color: #fdde9f;
+  font-style: italic;
+}
+.hero__description {
+  font-family: DM Sans;
+  color: #e9e4d8;
+  font-size: 16px;
+  line-height: 16px;
+  font-weight: 300;
+  word-spacing: 5px;
+  margin-bottom: 50px;
+}
+@media screen and (min-width: 724px) {
+  .hero__description {
+    font-size: 18px;
+    max-width: 550px;
+  }
+}
+@media screen and (min-width: 1380px) {
+  .hero__description {
+    font-size: 20px;
+    word-spacing: 7px;
+    line-height: 18px;
+  }
+}
+.hero__link {
+  color: #e9e4d8;
+  border: 1px solid #e9e4d8;
+  padding: 14px;
+  font-size: 16px;
+  line-height: 16px;
+  word-spacing: 8px;
+}
+.hero__coordinates {
+  font-size: 11px;
+  font-weight: 400;
+  line-height: 1.6;
+  letter-spacing: 1.5px;
+  color: #e9e4d8;
+  margin-top: 50px;
+}
+@media screen and (min-width: 724px) {
+  .hero__coordinates {
+    margin-top: 70px;
   }
 }/*# sourceMappingURL=main.css.map */

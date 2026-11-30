@@ -1,8 +1,8 @@
 @use "../../base/var" as *;
 
 .hero {
-  padding-top: 10px;
-  padding-bottom: 48px;
+  padding-top: 170px;
+  padding-bottom: 148px;
 
   background-image:
     linear-gradient($gradient, $gradient), url("../../../img/hero.webp");
@@ -12,12 +12,81 @@
   background-size: cover;
 
   @media screen and (min-width: 724px) {
-    padding-top: 32px;
-    padding-bottom: 80px;
+    padding-top: 220px;
+    padding-bottom: 150px;
   }
 
   @media screen and (min-width: 1380px) {
     padding-top: 262px;
     padding-bottom: 278px;
+  }
+  &__eyebrow {
+    font-size: 11px;
+    font-weight: 400;
+    line-height: 1.6;
+    letter-spacing: 1.5px;
+    color: $gold;
+  }
+  &__title {
+    font-size: 39px;
+    font-weight: 600;
+    line-height: 1.2;
+    color: $paper-deep;
+    font-family: Playfair Display;
+    margin-top: 24px;
+    margin-bottom: 16px;
+
+    @media screen and (min-width: 724px) {
+      font-size: 56px;
+    }
+
+    @media screen and (min-width: 1380px) {
+      font-size: 78px;
+      margin-bottom: 24px;
+    }
+  }
+  &__subtitle {
+    color: $gold;
+    font-style: italic;
+  }
+  &__description {
+    font-family: DM Sans;
+    color: $paper-deep;
+    font-size: 16px;
+    line-height: 16px;
+    font-weight: 300;
+    word-spacing: 5px;
+    margin-bottom: 50px;
+
+    @media screen and (min-width: 724px) {
+      font-size: 18px;
+      max-width: 550px;
+    }
+
+     @media screen and (min-width: 1380px) {
+      font-size: 20px;
+      word-spacing: 7px;
+          line-height: 18px;
+    }
+  }
+  &__link {
+    color: $paper-deep;
+    border: 1px solid $paper-deep;
+    padding: 14px;
+    font-size: 16px;
+    line-height: 16px;
+    word-spacing: 8px;
+  }
+  &__coordinates {
+    font-size: 11px;
+    font-weight: 400;
+    line-height: 1.6;
+    letter-spacing: 1.5px;
+    color: $paper-deep;
+    margin-top: 50px;
+
+    @media screen and (min-width: 724px) {
+      margin-top: 70px;
+    }
   }
 }

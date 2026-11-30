@@ -3,7 +3,9 @@
   padding-top: 10px;
   padding-bottom: 10px;
   background-color: $paper-deep;
-
+  position: fixed;
+  width: 100%;
+  z-index: 3;
 
   @media screen and (min-width: 724px) {
     padding-top: 9px;
@@ -11,59 +13,81 @@
   }
   @media screen and (min-width: 1380px) {
     padding-top: 14px;
-    padding-bottom: 40px;
-    position: fixed;
-    width: 100%;
-    z-index: 3;
-
+    padding-bottom: 20px;
   }
   &__container {
     display: flex;
     justify-content: space-between;
     align-items: center;
   }
-  &__logo{
+  &__logo {
     display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
   }
   &__img {
     width: 45px;
     height: 45px;
 
-    @media screen and (min-width: 724px) {
-      width: 110px;
-      height: 110px;
+    @media screen and (min-width: 1380px) {
+      width: 60px;
+      height: 60px;
     }
   }
-  &__box{
+  &__box {
     display: flex;
     flex-direction: column;
     gap: 4px;
+    @media screen and (min-width: 1380px) {
+      gap: 8px;
+    }
+  }
+  &__title {
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1.6;
+    letter-spacing: 2px;
+
+    @media screen and (min-width: 1380px) {
+      font-size: 20px;
+      letter-spacing: 3px;
+    }
+  }
+  &__text {
+    font-size: 9px;
+    font-weight: 400;
+    line-height: 1;
+    letter-spacing: 1px;
+    @media screen and (min-width: 1380px) {
+      font-size: 11px;
+      letter-spacing: 3px;
+    }
   }
   &__btn {
-    width: 60px;
-    height: 60px;
+    width: 40px;
+    height: 45px;
     background-color: transparent;
     display: flex;
     align-items: center;
     justify-content: center;
-    border-radius: 8px;
-    border-color: 1px solid $paper-deep;
+    border-color: 1px solid $olive-dark;
 
     @media screen and (min-width: 1380px) {
       display: none;
     }
   }
   &__icon {
-    width: 50px;
-    height: 50px;
+    width: 20px;
+    height: 20px;
   }
   &__use {
-    stroke: $paper-deep;
+    stroke: $olive-dark;
   }
-  &__nav{
+  &__nav {
     display: none;
 
-     @media screen and (min-width: 1380px) {
+    @media screen and (min-width: 1380px) {
       display: block;
     }
   }
@@ -74,16 +98,16 @@
       display: block;
       display: flex;
       gap: 26px;
-      border-top: 1px solid $paper-deep;
-      border-bottom: 1px solid $paper-deep;
+      border-top: 1px solid $olive-dark;
+      border-bottom: 1px solid $olive-dark;
       padding-top: 15px;
       padding-bottom: 15px;
     }
   }
   &__link {
-    color: $paper-deep;
-    font-family: Manrope;
-    font-size: 18px;
+    color: $olive-dark;
+    font-family: DM Sans;
+    font-size: 16px;
     font-style: normal;
     font-weight: 400;
     line-height: 20px;
