@@ -1,7 +1,8 @@
-.acquaintance{
-     padding-top: 10px;
-  padding-bottom: 10px;
-  background-color: $paper-deep;
+@use "../../base/var" as *;
+.acquaintance {
+  padding-top: 70px;
+  padding-bottom: 48px;
+  background-color: $cream;
 
   @media screen and (min-width: 724px) {
     padding-top: 9px;
@@ -10,5 +11,79 @@
   @media screen and (min-width: 1380px) {
     padding-top: 14px;
     padding-bottom: 20px;
+  }
+  &__container {
+
+
+     @media screen and (min-width: 724px) {
+       display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  }
+  &__title {
+    font-size: 34px;
+    font-weight: 600;
+    line-height: 1.2;
+    color: $olive-dark;
+    font-family: Playfair Display;
+    margin-top: 24px;
+    margin-bottom: 16px;
+
+
+    // @media screen and (min-width: 1380px) {
+    //   font-size: 78px;
+    //   margin-bottom: 24px;
+    // }
+  }
+  &__subtitle {
+    color: $olive;
+    font-style: italic;
+  }
+  &__block {
+    max-width: 380px;
+  }
+  &__box {
+    display: flex;
+      align-items: end;
+      gap: 8px;
+  }
+  &__text {
+    color: $olive;
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 400;
+
+    // @media screen and (min-width: 724px) {
+    //   font-size: 18px;
+    // }
+
+    //  @media screen and (min-width: 1380px) {
+    //   font-size: 20px;
+    //   word-spacing: 7px;
+    //       line-height: 18px;
+    // }
+  }
+  &__letter {
+    font-family: Playfair Display;
+    font-size: 56px;
+    font-weight: 600;
+    color: $olive;
+  }
+
+  &__link {
+    color: $olive-dark;
+    border-bottom: 1px solid $olive-dark;
+    padding: 14px;
+    font-size: 16px;
+    line-height: 16px;
+    word-spacing: 8px;
+    margin-top: 30px;
+  }
+  &__arrow {
+    margin-left: 8px;
+  }
+  &__one {
+    margin-bottom: 26px;
   }
 }
