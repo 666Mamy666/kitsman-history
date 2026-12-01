@@ -281,13 +281,13 @@ img {
 @media screen and (min-width: 724px) {
   .acquaintance {
     padding-top: 9px;
-    padding-bottom: 8px;
+    padding-bottom: 44px;
   }
 }
 @media screen and (min-width: 1380px) {
   .acquaintance {
-    padding-top: 14px;
-    padding-bottom: 20px;
+    padding-top: 50px;
+    padding-bottom: 50px;
   }
 }
 @media screen and (min-width: 724px) {
@@ -390,4 +390,111 @@ img {
     display: block;
     margin-bottom: 18px;
   }
+}
+
+.remembrance {
+  padding-top: 10px;
+  padding-bottom: 10px;
+  background-color: #4d5540;
+}
+@media screen and (min-width: 724px) {
+  .remembrance {
+    padding-top: 9px;
+    padding-bottom: 8px;
+  }
+}
+@media screen and (min-width: 1380px) {
+  .remembrance {
+    padding-top: 14px;
+    padding-bottom: 20px;
+  }
+}
+.remembrance__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  justify-content: center;
+}
+.remembrance__number {
+  font-size: 28px;
+  font-weight: 500;
+  line-height: 1.2;
+  color: #fdde9f;
+  font-family: Playfair Display;
+  margin-left: 10px;
+}
+@media screen and (min-width: 1380px) {
+  .remembrance__number {
+    font-size: 32px;
+  }
+}
+.remembrance__item {
+  width: 150px;
+  border-left: 1px solid #e9e4d8;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 70px;
+}
+.remembrance__item:nth-child(2), .remembrance__item:nth-child(4) {
+  border-right: 1px solid #e9e4d8;
+}
+@media screen and (min-width: 724px) {
+  .remembrance__item:nth-child(2) {
+    border-right: none;
+  }
+}
+@media screen and (min-width: 1380px) {
+  .remembrance__item {
+    height: 100px;
+    width: 320px;
+  }
+}
+.remembrance__text {
+  font-size: 10px;
+  font-weight: 400;
+  line-height: 1.6;
+  color: #e9e4d8;
+  margin-left: 10px;
+}
+@media screen and (min-width: 1380px) {
+  .remembrance__text {
+    font-size: 16px;
+  }
+}
+
+.quote {
+  padding-top: 170px;
+  padding-bottom: 148px;
+  background-color: #fbf9f3;
+}
+@media screen and (min-width: 724px) {
+  .quote {
+    padding-top: 220px;
+    padding-bottom: 150px;
+  }
+}
+@media screen and (min-width: 1380px) {
+  .quote {
+    padding-top: 262px;
+    padding-bottom: 278px;
+  }
+}
+.quote__title {
+  font-size: 30px;
+  font-weight: 600;
+  text-align: center;
+  line-height: 1.2;
+  color: #4d5540;
+  font-family: Playfair Display;
+}
+.quote__quotes {
+  font-size: 78px;
+  font-weight: 600;
+  text-align: center;
+  color: #72785b;
+  font-family: Playfair Display;
+  height: 25px;
+  margin-bottom: 30px;
 }/*# sourceMappingURL=main.css.map */
