@@ -297,6 +297,11 @@ img {
     align-items: center;
   }
 }
+@media screen and (min-width: 1380px) {
+  .acquaintance__container {
+    gap: 178px;
+  }
+}
 .acquaintance__title {
   font-size: 34px;
   font-weight: 600;
@@ -306,12 +311,23 @@ img {
   margin-top: 24px;
   margin-bottom: 16px;
 }
+@media screen and (min-width: 1380px) {
+  .acquaintance__title {
+    font-size: 58px;
+    max-width: 462px;
+  }
+}
 .acquaintance__subtitle {
   color: #72785b;
   font-style: italic;
 }
 .acquaintance__block {
   max-width: 380px;
+}
+@media screen and (min-width: 1380px) {
+  .acquaintance__block {
+    max-width: 580px;
+  }
 }
 .acquaintance__box {
   display: flex;
@@ -323,6 +339,23 @@ img {
   font-size: 16px;
   line-height: 24px;
   font-weight: 400;
+}
+@media screen and (min-width: 1380px) {
+  .acquaintance__text {
+    display: none;
+  }
+}
+.acquaintance__text-deckstop {
+  display: none;
+}
+@media screen and (min-width: 1380px) {
+  .acquaintance__text-deckstop {
+    display: block;
+    color: #72785b;
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 400;
+  }
 }
 .acquaintance__letter {
   font-family: Playfair Display;
@@ -344,4 +377,17 @@ img {
 }
 .acquaintance__one {
   margin-bottom: 26px;
+}
+.acquaintance__deckstop {
+  color: #72785b;
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 400;
+  display: none;
+}
+@media screen and (min-width: 1380px) {
+  .acquaintance__deckstop {
+    display: block;
+    margin-bottom: 18px;
+  }
 }/*# sourceMappingURL=main.css.map */
