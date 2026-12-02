@@ -528,4 +528,130 @@ img {
     letter-spacing: 3px;
     max-width: 168px;
   }
+}
+
+.footer {
+  padding-top: 10px;
+  padding-bottom: 10px;
+  background-color: #4d5540;
+}
+@media screen and (min-width: 724px) {
+  .footer {
+    padding-top: 9px;
+    padding-bottom: 8px;
+  }
+}
+@media screen and (min-width: 1380px) {
+  .footer {
+    padding-top: 14px;
+    padding-bottom: 20px;
+  }
+}
+.footer__block {
+  display: flex;
+  justify-content: space-between;
+}
+.footer__title {
+  font-size: 36px;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: 3px;
+  color: #e9e4d8;
+  font-family: Playfair Display;
+  margin-bottom: 8px;
+}
+@media screen and (min-width: 1380px) {
+  .footer__title {
+    font-size: 42px;
+  }
+}
+.footer__span {
+  color: #fdde9f;
+}
+.footer__text {
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1;
+  color: #d8d3c7;
+  max-width: 264px;
+}
+@media screen and (min-width: 1380px) {
+  .footer__text {
+    font-size: 16px;
+    max-width: 419px;
+  }
+}
+.footer__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  max-width: 180px;
+  margin-top: 50px;
+}
+@media screen and (min-width: 724px) {
+  .footer__list {
+    margin: 0;
+    max-width: 200px;
+  }
+}
+@media screen and (min-width: 1380px) {
+  .footer__list {
+    max-width: 250px;
+    gap: 24px;
+  }
+}
+.footer__link {
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1;
+  color: #e9e4d8;
+}
+@media screen and (min-width: 1380px) {
+  .footer__link {
+    font-size: 16px;
+  }
+}
+.footer__bottom {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  margin-top: 50px;
+  border-top: 1px solid #e9e4d8;
+  padding-top: 16px;
+}
+@media screen and (min-width: 724px) {
+  .footer__bottom {
+    flex-direction: row;
+    gap: 0;
+    justify-content: space-between;
+  }
+}
+.footer__description {
+  font-size: 10px;
+  font-weight: 400;
+  line-height: 1;
+  color: #77796f;
+}
+@media screen and (min-width: 1380px) {
+  .footer__description {
+    font-size: 14px;
+  }
+}
+
+.history {
+  padding-top: 1000px;
+  padding-bottom: 100px;
+  background-color: #4d5540;
+}
+@media screen and (min-width: 724px) {
+  .history {
+    padding-top: 9px;
+    padding-bottom: 8px;
+  }
+}
+@media screen and (min-width: 1380px) {
+  .history {
+    padding-top: 14px;
+    padding-bottom: 20px;
+  }
 }/*# sourceMappingURL=main.css.map */
