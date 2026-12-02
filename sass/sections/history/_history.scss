@@ -1,15 +1,64 @@
 @use "../../base/var" as *;
 .history {
-  padding-top: 1000px;
+  padding-top: 150px;
   padding-bottom: 100px;
-  background-color: $olive-dark;
+  background-color: $line;
 
   @media screen and (min-width: 724px) {
-    padding-top: 9px;
-    padding-bottom: 8px;
+    padding-top: 170px;
   }
   @media screen and (min-width: 1380px) {
-    padding-top: 14px;
-    padding-bottom: 20px;
+    padding-top: 200px;
+  }
+  &__container {
+    @media screen and (min-width: 724px) {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+  }
+  &__title {
+    font-size: 46px;
+    font-weight: 600;
+    line-height: 1.2;
+    color: $olive-dark;
+    font-family: Playfair Display;
+    margin-bottom: 18px;
+
+    @media screen and (min-width: 724px) {
+      max-width: 188px;
+      font-size: 56px;
+    }
+    @media screen and (min-width: 1380px) {
+    font-size: 92px;
+  }
+  }
+  &__text {
+    font-size: 16px;
+    font-weight: 300;
+    line-height: 1.4;
+    margin-bottom: 45px;
+
+    @media screen and (min-width: 724px) {
+      max-width: 370px;
+      font-size: 17px;
+    }
+      @media screen and (min-width: 1380px) {
+   font-size: 18px;
+   max-width: 600px;
+  }
+  }
+  &__photo {
+    @media screen and (min-width: 724px) {
+      width: 335px;
+      height: 306px;
+    }
+     @media screen and (min-width: 1380px) {
+     width: 527px;
+      height: 330px;
+  }
+  }
+  &__description {
+    margin-top: 4px;
   }
 }
