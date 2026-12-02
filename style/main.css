@@ -465,20 +465,20 @@ img {
 }
 
 .quote {
-  padding-top: 170px;
-  padding-bottom: 148px;
+  padding-top: 70px;
+  padding-bottom: 70px;
   background-color: #fbf9f3;
 }
 @media screen and (min-width: 724px) {
   .quote {
-    padding-top: 220px;
-    padding-bottom: 150px;
+    padding-top: 90px;
+    padding-bottom: 90px;
   }
 }
 @media screen and (min-width: 1380px) {
   .quote {
-    padding-top: 262px;
-    padding-bottom: 278px;
+    padding-top: 100px;
+    padding-bottom: 100px;
   }
 }
 .quote__title {
@@ -488,6 +488,21 @@ img {
   line-height: 1.2;
   color: #4d5540;
   font-family: Playfair Display;
+  margin-bottom: 15px;
+}
+@media screen and (min-width: 724px) {
+  .quote__title {
+    font-size: 40px;
+  }
+}
+@media screen and (min-width: 1380px) {
+  .quote__title {
+    font-size: 56px;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 24px;
+  }
 }
 .quote__quotes {
   font-size: 78px;
@@ -497,4 +512,20 @@ img {
   font-family: Playfair Display;
   height: 25px;
   margin-bottom: 30px;
+}
+.quote__text {
+  font-size: 9px;
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: 1px;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 120px;
+}
+@media screen and (min-width: 724px) {
+  .quote__text {
+    font-size: 11px;
+    letter-spacing: 3px;
+    max-width: 168px;
+  }
 }/*# sourceMappingURL=main.css.map */
