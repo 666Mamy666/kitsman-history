@@ -1,3 +1,4 @@
+@use "../../base/var" as *;
 .places{
      padding-top: 150px;
   padding-bottom: 100px;
@@ -24,7 +25,6 @@
     margin-bottom: 18px;
 
     @media screen and (min-width: 724px) {
-      max-width: 188px;
       font-size: 56px;
     }
     @media screen and (min-width: 1380px) {
