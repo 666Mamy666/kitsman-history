@@ -1,0 +1,56 @@
+@use "../../base/var" as *;
+.video {
+  padding-top: 50px;
+  padding-bottom: 100px;
+  background-color: $line;
+
+  @media screen and (min-width: 724px) {
+    padding-top: 90px;
+  }
+  @media screen and (min-width: 1380px) {
+    padding-top: 100px;
+  }
+  &__title {
+    font-weight: 600;
+    font-size: 34px;
+    line-height: 1.2;
+    font-family: Playfair Display;
+    margin-bottom: 16px;
+
+    @media screen and (min-width: 1380px) {
+      max-width: 700px;
+      font-size: 56px;
+      margin-bottom: 24px;
+    }
+  }
+  &__accent {
+    color: $olive;
+    font-style: italic;
+  }
+  &__text {
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.4;
+    color: $muted;
+    margin-bottom: 16px;
+
+    @media screen and (min-width: 724px) {
+      max-width: 560px;
+      margin-bottom: 50px;
+    }
+  }
+  &__wrapper {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    border-radius: 16px;
+  }
+   &__video {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+}
