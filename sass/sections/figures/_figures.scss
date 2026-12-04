@@ -1,0 +1,163 @@
+@use "../../base/var" as *;
+.figures {
+  padding-top: 150px;
+  padding-bottom: 100px;
+  background-color: $paper-deep;
+
+  @media screen and (min-width: 724px) {
+    padding-top: 170px;
+  }
+  @media screen and (min-width: 1380px) {
+    padding-top: 200px;
+  }
+  &__box{
+    
+     @media screen and (min-width: 1380px) {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  }
+  &__title {
+    font-size: 32px;
+    font-weight: 600;
+    line-height: 1.2;
+    font-family: Playfair Display;
+    margin-bottom: 16px;
+    @media screen and (min-width: 724px) {
+      font-size: 38px;
+      font-weight: 500;
+      max-width: 450px;
+    }
+    @media screen and (min-width: 1380px) {
+      font-size: 56px;
+      max-width: 700px;
+    }
+  }
+  &__title-accent {
+    color: $olive;
+    font-weight: 600;
+    font-family: Playfair Display;
+    height: 56px;
+    font-style: italic;
+  }
+  &__description {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.5;
+    color: $olive;
+
+    @media screen and (min-width: 724px) {
+      max-width: 470px;
+      font-size: 18px;
+    }
+       @media screen and (min-width: 1380px) {
+      max-width: 600px;
+    }
+  }
+  &__list {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    justify-content: center;
+    align-items: center;
+    margin-top: 24px;
+
+    @media screen and (min-width: 1380px) {
+      gap: 100px;
+      margin-top: 70px;
+    }
+  }
+  &__item {
+    @media screen and (min-width: 724px) {
+      display: flex;
+      gap: 24px;
+      justify-content: center;
+      align-items: center;
+
+      &:nth-child(2),
+      &:nth-child(4) {
+        flex-direction: row-reverse;
+      }
+    }
+     @media screen and (min-width: 1380px) {
+      gap: 200px;
+    }
+  }
+  &__image {
+    height: 400px;
+    width: 100%;
+
+    @media screen and (min-width: 724px) {
+      width: 272px;
+      height: 400px;
+    }
+    
+    @media screen and (min-width: 1380px) {
+    width: 442px;
+    height: 470px;
+    }
+  }
+  &__content{
+     @media screen and (min-width: 1380px) {
+   max-width: 666px;
+    }
+  }
+  &__period {
+    font-size: 14px;
+    font-weight: 300;
+    line-height: 1.5;
+    letter-spacing: 2px;
+    margin-top: 16px;
+    margin-bottom: 16px;
+
+    @media screen and (min-width: 1380px) {
+      font-size: 16px;
+    }
+  }
+  &__name {
+    font-size: 32px;
+    font-weight: 600;
+    line-height: 1.2;
+    font-family: Playfair Display;
+    margin-bottom: 16px;
+      @media screen and (min-width: 1380px) {
+      font-size: 38px;
+    }
+  }
+  &__profession {
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.5;
+    margin-bottom: 8px;
+
+      @media screen and (min-width: 1380px) {
+      font-size: 18px;
+    }
+  }
+  &__biography {
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.5;
+    color: $muted;
+
+      @media screen and (min-width: 1380px) {
+      font-size: 18px;
+    }
+  }
+  &__connection {
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 1.5;
+    margin-bottom: 20px;
+    border-top: 1px solid $muted;
+    padding-top: 8px;
+    max-width: 246px;
+
+      @media screen and (min-width: 1380px) {
+      font-size: 16px;
+      max-width: 306px;
+    }
+  }
+}
