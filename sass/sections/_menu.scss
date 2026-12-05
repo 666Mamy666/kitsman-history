@@ -1,14 +1,105 @@
-@use "../../base/var" as *;
+@use "../base/var" as *;
+
 .menu {
   position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background-color: rgba(0, 0, 0, 0.5);
+  inset: 0;
+  z-index: 10;
+
   display: flex;
   justify-content: center;
   align-items: center;
-  z-index: 3;
-  opacity: 1;
+
+  padding: 20px;
+  background-color: rgba(35, 39, 30, 0.65);
+  backdrop-filter: blur(5px);
+
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+
+  transition:
+    opacity 0.3s ease,
+    visibility 0.3s ease;
+
+  &.is-open {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+  }
+
+  &__nav {
+    position: relative;
+    width: 100%;
+    max-width: 520px;
+    max-height: 85vh;
+    overflow-y: auto;
+
+    padding: 65px 30px 35px;
+    background-color: $cream;
+    border-radius: 8px;
+
+    transform: translateY(20px);
+    transition: transform 0.3s ease;
+  }
+
+  &.is-open &__nav {
+    transform: translateY(0);
+  }
+
+  // Список посилань
+  &__list {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+  }
+
+  &__item {
+    padding-bottom: 15px;
+    border-bottom: 1px solid $line;
+  }
+
+  // Посилання
+  &__link {
+    display: block;
+
+    color: $olive-dark;
+    font-family: "DM Sans", sans-serif;
+    font-size: 17px;
+    font-weight: 500;
+    line-height: 1.5;
+
+    transition: color 0.2s ease;
+
+    &:hover {
+      color: $olive;
+    }
+  }
+
+  // Кнопка закриття
+  &__btn {
+    position: absolute;
+    top: 18px;
+    right: 20px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 35px;
+    height: 35px;
+
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+  }
+
+  &__icon {
+    width: 22px;
+    height: 22px;
+  }
+
+  // На великих екранах мобільне меню не потрібне
+  @media screen and (min-width: 1380px) {
+    display: none;
+  }
 }

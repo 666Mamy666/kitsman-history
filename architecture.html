@@ -18,50 +18,83 @@
 </head>
 
 <body>
-    <header class="header">
-        <div class="container header__container">
-            <div class="header__logo">
-                <a class="header__logo-link" href="./index.html">
-                    <img class="header__img" src="./img/logo.webp" alt="logo">
-                </a>
-                <div class="header__box">
-                    <h2 class="header__title">КІЦМАНЬ</h2>
-                    <p class="header__text">БУКОВИНА · УКРАЇНА</p>
-                </div>
+<header class="header">
+    <div class="container header__container">
+        <div class="header__logo">
+            <a class="header__logo-link" href="./index.html">
+                <img class="header__img" src="./img/logo.webp" alt="logo">
+            </a>
+            <div class="header__box">
+                <h2 class="header__title">КІЦМАНЬ</h2>
+                <p class="header__text">БУКОВИНА · УКРАЇНА</p>
             </div>
-            <button class="header__btn" type="button" aria-label="Відкрити меню">
-                <svg class="header__icon">
-                    <use class="header__use" href="./img/symbol-defs.svg#icon-menu"></use>
-                </svg>
-            </button>
-
-            <nav class="header__nav">
-                <ul class="header__list">
-                    <li class="header__item">
-                        <a class="header__link" href="./index.html">Головна</a>
+        </div>
+        <button class="header__btn" type="button" aria-label="Відкрити меню" aria-expanded="false"
+            aria-controls="mobile-menu" data-menu-open>
+            <svg class="header__icon">
+                <use class="header__use" href="./img/symbol-defs.svg#icon-menu"></use>
+            </svg>
+        </button>
+        <div class="menu" id="mobile-menu" data-menu>
+            <nav class="menu__nav">
+                <ul class="menu__list">
+                    <li class="menu__item">
+                        <a class="menu__link" href="./index.html">Головна</a>
                     </li>
-                    <li class="header__item">
-                        <a class="header__link" href="./history.html">Історія Кіцманя</a>
+                    <li class="menu__item">
+                        <a class="menu__link" href="./history.html">Історія Кіцманя</a>
                     </li>
-                    <li class="header__item">
-                        <a class="header__link" href="./architecture.html">Архітектурна спадщина</a>
+                    <li class="menu__item">
+                        <a class="menu__link" href="./architecture.html">Архітектурна спадщина</a>
                     </li>
-                    <li class="header__item">
-                        <a class="header__link" href="./places.html">Історичні місця</a>
+                    <li class="menu__item">
+                        <a class="menu__link" href="./places.html">Історичні місця</a>
                     </li>
-                    <li class="header__item">
-                        <a class="header__link" href="./figures.html">Видатні постаті</a>
+                    <li class="menu__item">
+                        <a class="menu__link" href="./figures.html">Видатні постаті</a>
                     </li>
-                    <li class="header__item">
-                        <a class="header__link" href="./photos.html">Кіцмань у фотографіях</a>
+                    <li class="menu__item">
+                        <a class="menu__link" href="./photos.html">Кіцмань у фотографіях</a>
                     </li>
-                    <li class="header__item">
-                        <a class="header__link" href="./author.html">Про автора</a>
+                    <li class="menu__item">
+                        <a class="menu__link" href="./author.html">Про автора</a>
                     </li>
                 </ul>
+                <button aria-label="Закрити меню" class="menu__btn" data-menu-close="" type="button">
+                    <svg aria-hidden="true" class="menu__icon" focusable="false">
+                        <use href="./img/symbol-defs.svg#icon-cancel"></use>
+                    </svg>
+                </button>
             </nav>
         </div>
-    </header>
+
+        <nav class="header__nav">
+            <ul class="header__list">
+                <li class="header__item">
+                    <a class="header__link" href="./index.html">Головна</a>
+                </li>
+                <li class="header__item">
+                    <a class="header__link" href="./history.html">Історія Кіцманя</a>
+                </li>
+                <li class="header__item">
+                    <a class="header__link" href="./architecture.html" aria-current="page">Архітектурна спадщина</a>
+                </li>
+                <li class="header__item">
+                    <a class="header__link" href="./places.html">Історичні місця</a>
+                </li>
+                <li class="header__item">
+                    <a class="header__link" href="./figures.html">Видатні постаті</a>
+                </li>
+                <li class="header__item">
+                    <a class="header__link" href="./photos.html">Кіцмань у фотографіях</a>
+                </li>
+                <li class="header__item">
+                    <a class="header__link" href="./author.html">Про автора</a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+</header>
     <main>
         <section class="architecture">
             <div class="container architecture__container">
@@ -223,6 +256,7 @@
             </ul>
         </div>
     </footer>
+    <script src="./js/menu.js" defer></script>
 </body>
 
 </html>

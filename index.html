@@ -29,12 +29,13 @@
                     <p class="header__text">БУКОВИНА · УКРАЇНА</p>
                 </div>
             </div>
-            <button class="header__btn" type="button" aria-label="Відкрити меню">
+            <button class="header__btn" type="button" aria-label="Відкрити меню" aria-expanded="false"
+                aria-controls="mobile-menu" data-menu-open>
                 <svg class="header__icon">
                     <use class="header__use" href="./img/symbol-defs.svg#icon-menu"></use>
                 </svg>
             </button>
-            <div class="menu">
+            <div class="menu" id="mobile-menu" data-menu>
                 <nav class="menu__nav">
                     <ul class="menu__list">
                         <li class="menu__item">
@@ -52,10 +53,10 @@
                         <li class="menu__item">
                             <a class="menu__link" href="./figures.html">Видатні постаті</a>
                         </li>
-                        <li class="header__item">
+                        <li class="menu__item">
                             <a class="menu__link" href="./photos.html">Кіцмань у фотографіях</a>
                         </li>
-                        <li class="header__item">
+                        <li class="menu__item">
                             <a class="menu__link" href="./author.html">Про автора</a>
                         </li>
                     </ul>
@@ -70,7 +71,7 @@
             <nav class="header__nav">
                 <ul class="header__list">
                     <li class="header__item">
-                        <a class="header__link" href="./index.html">Головна</a>
+                        <a class="header__link" href="./index.html" aria-current="page">Головна</a>
                     </li>
                     <li class="header__item">
                         <a class="header__link" href="./history.html">Історія Кіцманя</a>
@@ -189,35 +190,35 @@
     <footer class="footer">
         <div class="container">
             <div class="footer__block">
-            <div class="footer__box">
-            <h2 class="footer__title">КІЦМАНЬ <span class="footer__span">.</span></h2>
-            <p class="footer__text">Місто з глибоким корінням, живою пам’яттю та власним голосом</p>
-            </div>
-            <nav class="footer__nav">
-                <ul class="footer__list">
-                    <li class="footer__item">
-                        <a class="footer__link" href="./index.html">Головна</a>
-                    </li>
-                    <li class="footer__item">
-                        <a class="footer__link" href="./history.html">Історія</a>
-                    </li>
-                    <li class="footer__item">
-                        <a class="footer__link" href="./architecture.html">Архітектура</a>
-                    </li>
-                    <li class="footer__item">
-                        <a class="footer__link" href="./places.html">Історичні місця</a>
-                    </li>
-                    <li class="footer__item">
-                        <a class="footer__link" href="./figures.html">Видатні постаті</a>
-                    </li>
-                    <li class="footer__item">
-                        <a class="footer__link" href="./photos.html">фотографії</a>
-                    </li>
-                    <li class="footer__item">
-                        <a class="footer__link" href="./author.html">Про автора</a>
-                    </li>
-                </ul>
-            </nav>
+                <div class="footer__box">
+                    <h2 class="footer__title">КІЦМАНЬ <span class="footer__span">.</span></h2>
+                    <p class="footer__text">Місто з глибоким корінням, живою пам’яттю та власним голосом</p>
+                </div>
+                <nav class="footer__nav">
+                    <ul class="footer__list">
+                        <li class="footer__item">
+                            <a class="footer__link" href="./index.html">Головна</a>
+                        </li>
+                        <li class="footer__item">
+                            <a class="footer__link" href="./history.html">Історія</a>
+                        </li>
+                        <li class="footer__item">
+                            <a class="footer__link" href="./architecture.html">Архітектура</a>
+                        </li>
+                        <li class="footer__item">
+                            <a class="footer__link" href="./places.html">Історичні місця</a>
+                        </li>
+                        <li class="footer__item">
+                            <a class="footer__link" href="./figures.html">Видатні постаті</a>
+                        </li>
+                        <li class="footer__item">
+                            <a class="footer__link" href="./photos.html">фотографії</a>
+                        </li>
+                        <li class="footer__item">
+                            <a class="footer__link" href="./author.html">Про автора</a>
+                        </li>
+                    </ul>
+                </nav>
             </div>
             <ul class="footer__bottom">
                 <li class="footer__elements">
@@ -229,6 +230,7 @@
             </ul>
         </div>
     </footer>
+    <script src="./js/menu.js" defer></script>
 </body>
 
 </html>
