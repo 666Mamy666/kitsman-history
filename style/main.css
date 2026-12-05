@@ -204,7 +204,7 @@ img {
 .hero {
   padding-top: 170px;
   padding-bottom: 148px;
-  background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url("../../../img/hero.webp");
+  background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url("../img/hero.webp");
   background-repeat: no-repeat;
   background-position: center;
   background-size: cover;
